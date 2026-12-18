@@ -1,13 +1,11 @@
 import vteLogo from '../../vte.png'
-import ad1Source from '../../AD1.mp4'
 import ad2Source from '../../AD2.mp4'
-import ad3Source from '../../AD3.mp4'
 import './VideoPlayer.css'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { isYoutubeLiveSource, youtubeCleanPlayerVars, youtubeVideoId } from '../lib/media'
 import { formatDateTime, getChannelSchedule, getEventStatus, getPlaybackResumeOffset } from '../lib/schedule'
 
-const adSources = [ad1Source, ad2Source, ad3Source]
+const adSources = [ad2Source]
 const adBreakSeconds = 30 * 60
 
 let youtubeApiPromise
