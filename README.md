@@ -2,6 +2,18 @@
 
 Plataforma audiovisual construida con Next.js 15, React 19 y Supabase.
 
+## Aplicación React de televisión
+
+La implementación Vite/React de la TV 24/7 se encuentra en `react-tv/`; esta carpeta conserva la aplicación Next.js existente en la raíz.
+
+Para ejecutarla localmente:
+
+```bash
+cd react-tv
+npm install
+npm run dev
+```
+
 ## Secciones
 - `/` — portal principal VOLTAGE.
 - `/tv` — canales y emisiones en directo.
